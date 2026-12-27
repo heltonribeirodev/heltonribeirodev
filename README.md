@@ -14,34 +14,30 @@ Crio landing pages, sites e sistemas para pousadas, lojas e prestadores de servi
 
 ## Sites no ar
 
+Feitos com HTML, CSS, JavaScript e PHP.
+
 <table>
   <tr>
     <td width="33%" valign="top">
       <a href="https://supremaglassco.com.br"><img src="assets/projeto-suprema-glass.webp" width="100%" alt="Página inicial do site da Suprema Glass"></a>
-      <br><br>
+      <br>
       <b><a href="https://supremaglassco.com.br">Suprema Glass</a></b>
       <br>
       Vidraçaria. O visitante monta box, porta ou janela em um simulador e pede o orçamento pelo WhatsApp.
-      <br><br>
-      <sub>HTML, CSS, JavaScript e PHP</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://chalerecantodosol.com.br"><img src="assets/projeto-recanto-do-sol.webp" width="100%" alt="Página inicial do site do Recanto do Sol Chalés"></a>
-      <br><br>
+      <br>
       <b><a href="https://chalerecantodosol.com.br">Recanto do Sol Chalés</a></b>
       <br>
       Hospedagem. As datas ocupadas no Airbnb aparecem bloqueadas no calendário do site.
-      <br><br>
-      <sub>HTML, CSS, JavaScript e PHP</sub>
     </td>
     <td width="33%" valign="top">
       <a href="https://usesegredosdemulher.com.br"><img src="assets/projeto-segredos-de-mulher.webp" width="100%" alt="Página inicial da loja Segredos de Mulher"></a>
-      <br><br>
+      <br>
       <b><a href="https://usesegredosdemulher.com.br">Segredos de Mulher</a></b>
       <br>
       Loja de moda. Tem catálogo, sacola e painel próprio, e o pedido chega montado no WhatsApp.
-      <br><br>
-      <sub>HTML, CSS, JavaScript e PHP</sub>
     </td>
   </tr>
 </table>
